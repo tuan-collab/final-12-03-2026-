@@ -1,0 +1,21 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <OutputType>WinExe</OutputType>
+        <TargetFramework>net8.0-windows</TargetFramework>
+        <Nullable>enable</Nullable>
+        <UseWindowsForms>true</UseWindowsForms>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <RootNamespace>bai3</RootNamespace>
+    </PropertyGroup>
+
+    <ItemGroup>
+      <Compile Update="GUI\frmProductCatalog.cs">
+        <SubType>Form</SubType>
+      </Compile>
+      <Compile Update="GUI\frmAsyncReport.cs">
+        <SubType>Form</SubType>
+      </Compile>
+    </ItemGroup>
+
+</Project>
